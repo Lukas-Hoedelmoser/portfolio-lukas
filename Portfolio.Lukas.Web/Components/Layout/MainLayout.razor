@@ -1,17 +1,31 @@
 ﻿@inherits LayoutComponentBase
 
-<div class="page">
-    <div class="sidebar">
-        <NavMenu />
+<a class="skip-link" href="#main-content">Direkt zum Inhalt springen</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#hero" class="brand">Lukas Hödelmoser</a>
+        <nav aria-label="Hauptnavigation">
+            <ul class="nav-list">
+                <li><a href="#about">Profil</a></li>
+                <li><a href="#experience">Erfahrung</a></li>
+                <li><a href="#skills">Kompetenzen</a></li>
+                <li><a href="#projects">Projekte</a></li>
+                <li><a href="#education">Ausbildung</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
     </div>
+</header>
 
-    <main>
-        <div class="top-row px-4">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
-        </div>
+<main id="main-content">
+    @Body
+</main>
 
-        <article class="content px-4">
-            @Body
-        </article>
-    </main>
-</div>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; @DateTime.Now.Year Lukas Hödelmoser</p>
+        <p><a href="#hero">Nach oben</a></p>
+    </div>
+</footer>
+
