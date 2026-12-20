@@ -140,13 +140,16 @@ public static class PortfolioData
             Description: "Vollständiger tabellarischer Lebenslauf inkl. aller Stationen und Sprachkenntnisse",
             FilePath: "/docs/Lukas_Hoedelmoser_Lebenslauf.pdf",
             IsAvailable: true
-        ),
+        )
+	/* Später wieder aktivieren, sobald das PDF final ist:
+	,
         new(
             Title: "IT-Kompetenzprofil (PDF)",
             Description: "Detaillierte Übersicht über Technologien und Schwerpunkte",
             FilePath: "/docs/Kompetenzprofil_Lukas_Hoedelmoser.pdf",
             IsAvailable: false
         )
+	*/
     ];
 }
 
