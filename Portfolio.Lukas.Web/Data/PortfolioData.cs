@@ -7,46 +7,63 @@ public static class PortfolioData
     public static PortfolioProfile Profile => new(
         Name: "Lukas Hödelmoser",
         RoleTitle: "IT Systems Engineer | Linux & Infrastructure | Cloud & DevOps",
-        Tagline: "Systemtechniker mit Schwerpunkt auf stabilem Serverbetrieb, Virtualisierung und praxisnaher Automatisierung.",
-        AboutSummary: "IT-Systemtechniker mit HTL-Ausbildung und praktischer Erfahrung in Serveradministration, Virtualisierung sowie 2nd-Level-Support in anspruchsvollen Unternehmensumgebungen.",
-        WorkingStyle: "Strukturierte Fehleranalyse, saubere Dokumentation und pragmatische Automatisierung wiederkehrender Betriebsaufgaben.",
-        Direction: "Aktive Vertiefung in Richtung Linux-Infrastruktur, Containerisierung (Docker), CI/CD und Cloud-/DevOps-Praktiken.",
-        Email: "lukas@hoedelmoser.at",
-        Location: "Niederösterreich / Raum Wien",
-        GitHubUrl: "https://github.com/", // TODO: echten GitHub-Link eintragen oder auf null setzen
-        LinkedInUrl: null,                // TODO: echten LinkedIn-Link eintragen oder auf null lassen
-        PhotoPath: null                   // Optional: "/images/profile.webp"
+        Tagline: "IT-Systemtechniker mit HTL-Ausbildung und praktischer Erfahrung in Serveradministration, Virtualisierung und 2nd-Level-Support.",
+        AboutSummary: "IT-Systemtechniker mit Abschluss am Kolleg für Informatik und Systemtechnik (HTL Mödling) sowie praktischer Erfahrung im Betrieb von Windows-, Linux- und VMware-Umgebungen.",
+        WorkingStyle: "Analytische Fehlerdiagnose, strukturierte Prozessoptimierung, saubere Dokumentation und zuverlässiger Betrieb unter realen Produktionsbedingungen.",
+        Direction: "Gezielte Weiterentwicklung in den Bereichen Docker, .NET-Webentwicklung, Datenbanken (PostgreSQL) und automatisierte DevOps-Workflows.",
+        Email: "l.hoedelmoser@live.de",
+        Location: "Ternitz / Raum Wien, Österreich",
+        GitHubUrl: "https://github.com/Lukas-Hoedelmoser",
+        LinkedInUrl: "https://www.linkedin.com/in/lukas-h%C3%B6delmoser-6a4602230/",
+        PhotoPath: null // Optional: Profilbild als /images/profile.webp ablegen und Pfad hier eintragen
     );
 
     public static IReadOnlyList<ExperienceItem> Experiences =>
     [
         new(
-            Company: "Octapharma",
-            Role: "System Engineer",
-            Period: "YYYY – YYYY", // TODO: exakten Zeitraum aus Lebenslauf eintragen
-            Location: "Wien",
-            Summary: "Betrieb, Wartung und Weiterentwicklung von Server- und Infrastrukturkomponenten im regulierten Unternehmensumfeld.",
+            Company: "cp-consult (Projekteinsatz bei Octapharma)",
+            Role: "System Engineer / 2nd Level Support",
+            Period: "01/2022 – 07/2022",
+            Location: "Wien (Vollzeit)",
+            Summary: "Serveradministration, Virtualisierung, Migrationen und 2nd-Level-Support im laufenden Unternehmensbetrieb.",
             Highlights:
             [
-                "Administration von Windows-Server- und Active-Directory-Umgebungen",
-                "Betreuung und Betrieb virtualisierter Systeme auf Basis von VMware vSphere / ESXi",
-                "Bearbeitung komplexer Störungen im 2nd-Level-Support inklusive Dokumentation"
+                "Administration von Windows-Servern, Active Directory, Updates und Diensten",
+                "Administration virtueller Server mit VMware vSphere sowie Betreuung von RHEL- und SUSE-Linux-Servern",
+                "Überwachung und Fehleranalyse von Backups sowie Zertifikatsverwaltung für interne Webserver",
+                "Administration von Box und Verantwortung für die SharePoint-Migration inkl. Benutzersupport",
+                "Selbstständige Fehleranalyse und Problemlösung im laufenden Betrieb"
             ],
-            Technologies: ["Windows Server", "Active Directory", "VMware vSphere", "ESXi", "2nd-Level-Support"]
+            Technologies: ["Windows Server", "Active Directory", "VMware vSphere", "RHEL", "SUSE Linux", "SharePoint", "TLS/Zertifikate"]
         ),
         new(
-            Company: "Frequentis AG",
+            Company: "cp-consult (Projekteinsatz bei Frequentis AG)",
             Role: "System Engineer",
-            Period: "YYYY – YYYY", // TODO: exakten Zeitraum aus Lebenslauf eintragen
-            Location: "Wien / Projektstandorte",
-            Summary: "Infrastruktur- und Systembetrieb für sicherheitskritische Kommunikations- und Leitsysteme.",
+            Period: "01/2021 – 08/2021",
+            Location: "Norwegen (Vollzeit)",
+            Summary: "Midlife Upgrade von ICCS-3020-Systemen für sicherheitskritische Feuerwehr-Notrufzentralen.",
             Highlights:
             [
-                "Installation, Konfiguration und Wartung von Linux- und Windows-Serversystemen",
-                "Fehleranalyse und Systemstabilisierung im laufenden Projekt- und Kundenbetrieb",
-                "Zusammenarbeit mit Fachabteilungen bei Rollouts und Systemupdates"
+                "Serverhardware-Aufbau, Einbau und strukturierte Verkabelung vor Ort",
+                "Installation und Konfiguration von VMware ESXi",
+                "Einrichtung von 10-GbE-Netzwerk- und Storage-Anbindungen",
+                "Konfiguration von VLANs und IP-Adresskonzepten",
+                "Mitarbeit bei Hardwaremigrationen und Systemumschaltungen im laufenden Betrieb"
             ],
-            Technologies: ["Linux", "Windows Server", "Netzwerktechnik", "Virtualisierung"]
+            Technologies: ["VMware ESXi", "10-GbE Networking", "VLANs", "Storage", "Serverhardware", "ICCS 3020"]
+        ),
+        new(
+            Company: "LernQuadrat",
+            Role: "Nachhilfelehrer",
+            Period: "10/2018 – 03/2020",
+            Location: "Österreich",
+            Summary: "Vermittlung technischer und mathematischer Grundlagen.",
+            Highlights:
+            [
+                "Einzel- und Gruppenunterricht in Mathematik, Informatik und verschiedenen Programmiersprachen",
+                "Strukturierte Aufbereitung komplexer technischer Zusammenhänge"
+            ],
+            Technologies: ["Informatik", "Programmierung", "Mathematik"]
         )
     ];
 
@@ -54,34 +71,32 @@ public static class PortfolioData
     [
         new("Operating Systems",
         [
-            new("Windows Server", SkillLevel.Berufserfahrung, "Administration, Rollen & Dienste im Produktivbetrieb"),
-            new("Linux (Debian / Arch / Ubuntu)", SkillLevel.Berufserfahrung, "Serverbetrieb, Shell-Administration, Troubleshooting")
+            new("Linux (RHEL, SUSE, Arch/Debian)", SkillLevel.Berufserfahrung, "Serverbetrieb, Shell-Administration und Troubleshooting"),
+            new("Windows Server", SkillLevel.Berufserfahrung, "Administration, Updates, Rollen- und Dienstverwaltung")
         ]),
         new("Infrastructure & Virtualization",
         [
-            new("VMware vSphere / ESXi", SkillLevel.Berufserfahrung, "VM-Lifecycle, Ressourcenverwaltung, Host-Betrieb"),
-            new("Active Directory", SkillLevel.Berufserfahrung, "Benutzer-, Gruppen- und Richtlinienverwaltung"),
-            new("Docker & Docker Compose", SkillLevel.PraktischeAnwendung, "Containerisierter Betrieb eigener Dienste und Web-Apps")
+            new("VMware vSphere & ESXi", SkillLevel.Berufserfahrung, "Installation, Konfiguration und Betrieb virtueller Serverlandschaften"),
+            new("Active Directory & SharePoint", SkillLevel.Berufserfahrung, "Verzeichnisdienst-Administration, Migrationen und Benutzersupport"),
+            new("Docker & Docker Compose", SkillLevel.Lernbereich, "Containerisierung eigener Webanwendungen und Self-Hosting")
         ]),
         new("Networking",
         [
-            new("TCP/IP, DNS, HTTP/TLS", SkillLevel.Berufserfahrung, "Fehlersuche, Zertifikate, Domain- und Routing-Konzepte"),
-            new("Nginx Reverse Proxy", SkillLevel.PraktischeAnwendung, "TLS-Terminierung und Multi-Service-Routing auf Linux-Hosts")
+            new("TCP/IP, VLANs, 10-GbE & Storage", SkillLevel.Berufserfahrung, "Netzwerk- und Storage-Anbindung bei Infrastruktur-Upgrades"),
+            new("Zertifikatsverwaltung & Nginx", SkillLevel.PraktischeAnwendung, "TLS-Zertifikate für interne Webserver und Reverse-Proxy-Konzepte"),
+            new("Cisco Packet Tracer", SkillLevel.PraktischeAnwendung, "Netzwerkplanung und Routing-Grundlagen")
         ]),
         new("Automation & Scripting",
         [
-            new("Bash / Shell-Scripting", SkillLevel.PraktischeAnwendung, "Automatisierung von Routineaufgaben auf Linux-Systemen"),
-            new("PowerShell", SkillLevel.PraktischeAnwendung, "Windows-Administration und wiederkehrende Abfragen")
+            new("Python", SkillLevel.PraktischeAnwendung, "Skripting, Automatisierung und Softwareentwicklung"),
+            new("Bash", SkillLevel.PraktischeAnwendung, "Automatisierung und Systemadministration unter Linux")
         ]),
-        new("Cloud & DevOps",
+        new("Development & Databases",
         [
-            new("Git & GitHub", SkillLevel.PraktischeAnwendung, "Versionsverwaltung, strukturierte Workflows"),
-            new("CI/CD (GitHub Actions)", SkillLevel.Lernbereich, "Automatisierte Builds und containerisierte Deployments"),
-            new("Cloud-Grundlagen (Hetzner / IaaS)", SkillLevel.PraktischeAnwendung, "Aufbau und Absicherung eigener Linux-Server")
-        ]),
-        new("Development",
-        [
-            new(".NET / ASP.NET Core / Blazor", SkillLevel.Lernbereich, "Umsetzung dieses Portfolios und eigener Web-Komponenten")
+            new("C# & .NET / Blazor", SkillLevel.PraktischeAnwendung, "Objektorientierte Entwicklung und Aufbau dieses Portfolios"),
+            new("SQL & PostgreSQL", SkillLevel.PraktischeAnwendung, "Relationale Datenbanken, Abfragen und Datenmodellierung"),
+            new("HTML, CSS, JavaScript", SkillLevel.PraktischeAnwendung, "Responsive Webentwicklung und UI/UX-Grundlagen"),
+            new("C, Kotlin, PHP", SkillLevel.PraktischeAnwendung, "Ausbildungs- und Projektkenntnisse (u. a. Android & Mikrocontroller)")
         ])
     ];
 
@@ -97,32 +112,41 @@ public static class PortfolioData
             ChallengesAndDecisions: "Bewusste Entscheidung für Static SSR statt dauerhafter SignalR-Verbindungen für bessere Core Web Vitals und einfacheres Proxy-Setup.",
             Result: "Schlanke, barrierearme Single-Page-Anwendung mit modularer Datenstruktur und reproduzierbarem Docker-Deployment.",
             Technologies: [".NET", "Blazor Static SSR", "Docker Compose", "Nginx", "Linux", "Git"],
-            RepositoryUrl: null,
+            RepositoryUrl: "https://github.com/Lukas-Hoedelmoser",
             LiveUrl: "https://lukas.hoedelmoser.at"
         )
-        // Weitere reale Projekte (z. B. Homelab, Self-Hosted Services, CI/CD) hier ergänzen, sobald ausgearbeitet.
     ];
 
     public static IReadOnlyList<EducationItem> Education =>
     [
         new(
             Institution: "HTL Mödling",
-            Program: "Kolleg Informatik – Systemtechnik",
-            Period: "2018 – 2020",
+            Program: "Kolleg für Informatik und Systemtechnik",
+            Period: "09/2018 – 10/2020",
             Details: "Vertiefung in Systemtechnik, Netzwerkinfrastruktur, Betriebssysteme und Softwareentwicklung."
         ),
         new(
             Institution: "HTL Mödling",
-            Program: "Fachschule Maschinenbau- und Anlagentechnik",
-            Period: "2012 – 2016",
+            Program: "Fachschule für Maschinenbau und Anlagentechnik",
+            Period: "09/2012 – 10/2016",
             Details: "Technische Grundlagenausbildung mit starkem Praxisbezug."
         )
     ];
 
     public static IReadOnlyList<DocumentItem> Documents =>
     [
-        new("Lebenslauf (PDF)", "Aktueller tabellarischer Lebenslauf", "/docs/Lebenslauf_Lukas_Hoedelmoser.pdf", IsAvailable: false),
-        new("IT-Kompetenzprofil (PDF)", "Detaillierte Übersicht über Technologien und Schwerpunkte", "/docs/Kompetenzprofil_Lukas_Hoedelmoser.pdf", IsAvailable: false)
+        new(
+            Title: "Lebenslauf (PDF)",
+            Description: "Vollständiger tabellarischer Lebenslauf inkl. aller Stationen und Sprachkenntnisse",
+            FilePath: "/docs/Lukas_Hoedelmoser_Lebenslauf.pdf",
+            IsAvailable: true
+        ),
+        new(
+            Title: "IT-Kompetenzprofil (PDF)",
+            Description: "Detaillierte Übersicht über Technologien und Schwerpunkte",
+            FilePath: "/docs/Kompetenzprofil_Lukas_Hoedelmoser.pdf",
+            IsAvailable: false
+        )
     ];
 }
 

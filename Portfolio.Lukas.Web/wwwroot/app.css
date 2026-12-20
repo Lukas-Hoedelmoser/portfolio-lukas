@@ -164,3 +164,245 @@ body {
     color: var(--accent);
 }
 
+
+/* Typografie & Überschriften */
+.eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0 0 0.75rem;
+}
+
+.hero-title {
+    font-size: clamp(2.1rem, 5vw, 3.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+}
+
+.hero-tagline {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    max-width: 60ch;
+    margin: 0 0 2rem;
+}
+
+.section-title {
+    font-size: 1.65rem;
+    letter-spacing: -0.015em;
+    margin: 0 0 1.5rem;
+}
+
+.section-intro {
+    color: var(--text-secondary);
+    margin: -0.75rem 0 1.75rem;
+    max-width: 65ch;
+}
+
+.muted {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.meta {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    margin: 0;
+}
+
+/* Layouts & Grids */
+.hero-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.hero-photo {
+    border-radius: 50%;
+    border: 2px solid var(--border-subtle);
+    object-fit: cover;
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.25rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+/* Cards */
+.card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+}
+
+.card p {
+    margin: 0 0 0.75rem;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-summary {
+    color: var(--text-secondary);
+}
+
+/* Listen & Tags */
+.bullet-list {
+    margin: 0.75rem 0 1.25rem;
+    padding-left: 1.25rem;
+}
+
+.bullet-list li {
+    margin-bottom: 0.4rem;
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 0.5rem;
+}
+
+.tag {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+}
+
+/* Skills & Badges */
+.skill-list {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.skill-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.25rem;
+}
+
+.skill-context {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.badge-pro {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+.badge-practical {
+    background-color: rgba(148, 163, 184, 0.14);
+    color: var(--text-primary);
+    border-color: var(--border-subtle);
+}
+
+.badge-learning,
+.badge-status {
+    background-color: var(--bg-elevated);
+    color: var(--text-secondary);
+    border-color: var(--border-subtle);
+}
+
+/* Case Studies & Dokumente */
+.case-study-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem 1.5rem;
+    margin: 1rem 0 1.25rem;
+}
+
+.case-study-grid dt {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    margin-bottom: 0.25rem;
+}
+
+.case-study-grid dd {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+}
+
+.project-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.doc-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
