@@ -15,7 +15,7 @@ public static class PortfolioData
         Location: "Ternitz / Raum Wien, Österreich",
         GitHubUrl: "https://github.com/Lukas-Hoedelmoser",
         LinkedInUrl: "https://www.linkedin.com/in/lukas-h%C3%B6delmoser-6a4602230/",
-        PhotoPath: null // Optional: Profilbild als /images/profile.webp ablegen und Pfad hier eintragen
+        PhotoPath: "/images/profile.jpg"
     );
 
     public static IReadOnlyList<ExperienceItem> Experiences =>
