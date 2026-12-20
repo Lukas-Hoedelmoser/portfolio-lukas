@@ -69,8 +69,8 @@ yarn-debug.log*
 pnpm-debug.log*
 
 # --- Obsidian ---
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+**/.obsidian/workspace*.json
+**/.obsidian/workspace-mobile.json
 .trash/
 
 # --- Operating system ---
