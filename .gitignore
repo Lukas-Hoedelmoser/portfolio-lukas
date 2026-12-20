@@ -1,0 +1,101 @@
+# ============================================================
+# Portfolio Lukas - .gitignore
+# .NET 10 / ASP.NET Core / Blazor / Docker
+# ============================================================
+
+# --- .NET build outputs ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+TestResults/
+coverage/
+coverage.*
+
+# --- .NET / Visual Studio ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.tmp_proj
+*.csproj.user
+*.vbproj.user
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- JetBrains Rider / IntelliJ ---
+.idea/
+*.sln.iml
+
+# --- VS Code / VSCodium ---
+.history/
+*.code-workspace
+
+# --- Local configuration and secrets ---
+.env
+.env.*
+!.env.example
+*.local.json
+*.secrets.json
+secrets/
+secrets.*
+appsettings.*.local.json
+appsettings.*.secrets.json
+
+# --- Certificates and private keys ---
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+
+# --- Docker ---
+docker-compose.override.yml
+docker-compose.*.override.yml
+
+# --- Node.js (if needed for frontend tooling) ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- Obsidian ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# --- Operating system ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# --- Temporary files ---
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+*~
+*.temp
+*.log
+
+# --- Local deployment / backup artifacts ---
+*.tar
+*.tar.gz
+*.zip
+*.bak.*
